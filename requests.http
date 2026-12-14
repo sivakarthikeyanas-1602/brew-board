@@ -1,0 +1,33 @@
+# Sample requests for the Brew Board API.
+# In VS Code, install the "REST Client" extension and click "Send Request" above a request.
+
+@base = http://localhost:3000
+@voter = test-voter-0001
+
+### Every coffee (myVote shows what this voter has voted for)
+GET {{base}}/api/coffees
+X-Voter-Id: {{voter}}
+
+### Vote for coffee 3
+POST {{base}}/api/coffees/3/vote
+X-Voter-Id: {{voter}}
+
+### The same vote again: expect 409
+POST {{base}}/api/coffees/3/vote
+X-Voter-Id: {{voter}}
+
+### No voter id: expect 400
+POST {{base}}/api/coffees/3/vote
+
+### A coffee that does not exist: expect 404
+POST {{base}}/api/coffees/9999/vote
+X-Voter-Id: {{voter}}
+
+### The top 5
+GET {{base}}/api/leaderboard
+
+### The top 3
+GET {{base}}/api/leaderboard?limit=3
+
+### A bad limit: expect 400
+GET {{base}}/api/leaderboard?limit=0
