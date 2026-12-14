@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brew Board: vote for your favourite coffee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div>
+        <h1>Brew Board</h1>
+        <p class="muted">One vote per coffee. Counts update live, so you see other people's votes too.</p>
+      </div>
+      <p class="status" id="status" role="status">Loading coffees...</p>
+    </header>
+
+    <div class="layout">
+      <section aria-label="Coffees">
+        <ul class="grid" id="grid"></ul>
+      </section>
+
+      <aside class="board" aria-labelledby="board-title">
+        <h2 id="board-title">Top 5</h2>
+        <ol class="board-list" id="board"></ol>
+        <p class="hint" id="board-note">The leaderboard updates after every vote.</p>
+      </aside>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
