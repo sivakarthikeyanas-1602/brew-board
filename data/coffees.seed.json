@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Chikmagalur Sunrise", "origin": "Chikmagalur, Karnataka", "roast": "Medium", "notes": "Milk chocolate, orange peel", "priceInr": 520, "votes": 34 },
+  { "id": 2, "name": "Coorg Estate Dark", "origin": "Kodagu, Karnataka", "roast": "Dark", "notes": "Cocoa, toasted almond", "priceInr": 480, "votes": 41 },
+  { "id": 3, "name": "Araku Valley Pour-Over", "origin": "Araku Valley, Andhra Pradesh", "roast": "Light", "notes": "Jasmine, ripe berries", "priceInr": 690, "votes": 27 },
+  { "id": 4, "name": "Monsooned Malabar", "origin": "Malabar Coast, Kerala", "roast": "Medium", "notes": "Earthy, warm spice, low acidity", "priceInr": 560, "votes": 19 },
+  { "id": 5, "name": "Baba Budan Heritage", "origin": "Baba Budangiri, Karnataka", "roast": "Medium", "notes": "Caramel, red apple", "priceInr": 610, "votes": 22 },
+  { "id": 6, "name": "Nilgiri Highlands", "origin": "Nilgiris, Tamil Nadu", "roast": "Light", "notes": "Black tea, lemon zest", "priceInr": 640, "votes": 15 },
+  { "id": 7, "name": "Wayanad Robusta Strong", "origin": "Wayanad, Kerala", "roast": "Dark", "notes": "Dark chocolate, molasses", "priceInr": 390, "votes": 12 },
+  { "id": 8, "name": "Bisle Ghat Honey Process", "origin": "Bisle Ghat, Karnataka", "roast": "Light", "notes": "Honey, stone fruit", "priceInr": 720, "votes": 9 },
+  { "id": 9, "name": "Palani Hills Classic", "origin": "Palani Hills, Tamil Nadu", "roast": "Medium", "notes": "Brown sugar, hazelnut", "priceInr": 540, "votes": 17 },
+  { "id": 10, "name": "Shevaroy Morning", "origin": "Shevaroy Hills, Tamil Nadu", "roast": "Medium", "notes": "Nutty, mild citrus", "priceInr": 500, "votes": 11 },
+  { "id": 11, "name": "Filter Kaapi House Blend", "origin": "Karnataka, with 20% chicory", "roast": "Dark", "notes": "Bold, chicory, jaggery", "priceInr": 340, "votes": 48 },
+  { "id": 12, "name": "Cold Brew Citrus Lot", "origin": "Chikmagalur, Karnataka", "roast": "Light", "notes": "Grapefruit, cane sugar", "priceInr": 590, "votes": 8 }
+]
